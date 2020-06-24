@@ -1,4 +1,4 @@
-Vải thun tixi là chất liệu vải thun được sử dụng phổ biến trong may mặc bởi nó mang nhiều đặc tính vượt trội. Cụ thể thế nào, cùng đọc ngay những thông tin bên dưới để biết bạn nhé!
+[Vải thun tixi](https://github.com/BuiMiMi/kienthucdongphuc/wiki/V%E1%BA%A3i-Thun-Tixi-V%C3%A0-Th%C3%B4ng-Tin-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) là chất liệu vải thun được sử dụng phổ biến trong may mặc bởi nó mang nhiều đặc tính vượt trội. Cụ thể thế nào, cùng đọc ngay những thông tin bên dưới để biết bạn nhé!
 
 ## Vải Thun Tixi Là Gì?
 ✔ Một câu hỏi được khá nhiều người thắc mắc và mong muốn tìm lời giải đáp: Vải thun tixi là gì?
