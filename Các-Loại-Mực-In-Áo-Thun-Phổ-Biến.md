@@ -69,14 +69,15 @@ Thử nghiệm sản phẩm vải sau in:
 * Kiểm tra độ mềm của lớp in 1 phía và cả 2 phía
 * Kiểm tra độ đàn hồi của lớp in một phía và cả 2 phía (kéo chiều vải theo chiều vuông góc với sợi vải)
 * Kiểm tra đội linh hoạt xem mảnh vải nào cứng hơn
+
 ## Cách Kiểm Tra Mực In Áo Thun Đồng Phục
 ✔ Để biết được mực in áo thun đồng phục có chất lượng hay không, bạn có thể tiến hành những cách sau:
 
-## Khi giặt, kiểm tra xem màu nước có thay đổi hay không, nếu màu nước bị đỏi chứng tỏ áo bạn bị ra màu.
-## Kéo giãn áo, kiểm tra vải có mềm, co giãn hay không, hình in có bị vỡ không. Hoặc dùng tay cậy hình in xem có dễ bong hay không.
-## Hình in có rõ nét và chân thực hay không.
-## Nếu không có vấn đề gì xảy ra thì mực in áo đã đạt chất lượng.
-## Mẹo Giữ Hình In Áo Thun Không Bị Phai Màu
+* Khi giặt, kiểm tra xem màu nước có thay đổi hay không, nếu màu nước bị đỏi chứng tỏ áo bạn bị ra màu.
+* Kéo giãn áo, kiểm tra vải có mềm, co giãn hay không, hình in có bị vỡ không. Hoặc dùng tay cậy hình in xem có dễ bong hay không.
+* Hình in có rõ nét và chân thực hay không.
+* Nếu không có vấn đề gì xảy ra thì mực in áo đã đạt chất lượng.
+* Mẹo Giữ Hình In Áo Thun Không Bị Phai Màu
 ✔ Để giữ cho áo thun luôn bền đẹp, hình in có tuổi thọ cao thì bạn cần ghi nhớ những mẹo sau:
 
 * Khi mang áo thun vừa đặt in may về, bạn không nên giặt ngay vì có thể mực in chưa kịp khô. Do đó, bạn nên lôn mặt trái áo và dùng bàn là ủi lên hình in từ 3 đến 5 phút. Điều này giúp làm chết mực và giúp hình in bám chặt vào áo.
@@ -86,4 +87,5 @@ Thử nghiệm sản phẩm vải sau in:
 * Khi phơi áo nên lộn trái mặt áo, tránh để 2 mặt hình in tiếp xúc với nhau khiến chúng dễ bị dính lại.
 
 Khi ủi cần lộn mặt trái áo để không làm bong tróc hình in. Trên đây là tổng hợp những loại mực in áo thun đồng phục được dùng phổ biến nhất hiện nay. Hi vọng có thể mang đến nhữn thông tin hữu ích nhất cho bạn. Đồng hành cùng Xưởng in đồng phục chúng tôi để cập nhật thêm nhiều thông tin hữu ích khác bạn nhé!
+
 Nguồn: [https://www.bici.vn/n/cac-loai-muc-in-ao-thun-dong-phuc.html](https://www.bici.vn/n/cac-loai-muc-in-ao-thun-dong-phuc.html)
