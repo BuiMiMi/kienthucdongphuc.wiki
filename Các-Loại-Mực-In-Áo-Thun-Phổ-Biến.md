@@ -1,4 +1,4 @@
-Việc chọn mực in nào thích hợp để in áo theo yêu cầu rất quan trọng. Vậy bạn có biết các loại mực in áo thun phổ biến phổ biến nhất hiện nay là những cái tên nào không? Mời bạn cùng theo dõi những thông tin dưới đây để có kiến thức hữu ích cho mình bạn nhé!
+Việc chọn mực in nào thích hợp để in áo theo yêu cầu rất quan trọng. Vậy bạn có biết [các loại mực in áo thun](https://github.com/BuiMiMi/kienthucdongphuc/wiki/C%C3%A1c-Lo%E1%BA%A1i-M%E1%BB%B1c-In-%C3%81o-Thun-Ph%E1%BB%95-Bi%E1%BA%BFn) phổ biến phổ biến nhất hiện nay là những cái tên nào không? Mời bạn cùng theo dõi những thông tin dưới đây để có kiến thức hữu ích cho mình bạn nhé!
 
 ## Các Loại Mực In Áo Thun Đồng Phục Phổ Biến Hiện Nay
 ✔ Trong in ấn may mặc hiện nay có 5 loại mực in áo thun thông dụng nhất như:
@@ -8,6 +8,7 @@ Việc chọn mực in nào thích hợp để in áo theo yêu cầu rất quan
 * Mực UV
 * Mực Plastisol
 * Mực Sublimation
+
 ✔ Mỗi loại mực khác nhau sẽ có những đặc điểm riêng, cụ thể như sau:
 
 ➥ Mực in gốc nước
