@@ -1,4 +1,4 @@
-Hiện nay có nhiều loại chất liệu khác nhau được dùng để làm khung in lụa thủ công như: Nhôm, gỗ, sắt, nhựa… Vậy bạn biết gì về khung in lụa? Cùng đọc ngay những thông tin chia sẻ dưới đây để biết rõ hơn về vật dụng này bạn nhé!
+Hiện nay có nhiều loại chất liệu khác nhau được dùng để làm khung in lụa thủ công như: Nhôm, gỗ, sắt, nhựa… Vậy bạn biết gì về [khung in lụa](https://github.com/BuiMiMi/kienthucdongphuc/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-Khung-In-L%E1%BB%A5a)? Cùng đọc ngay những thông tin chia sẻ dưới đây để biết rõ hơn về vật dụng này bạn nhé!
 
 ## Khung In Lụa Là Gì?
 ✔ Khung in lụa được dùng để căn lụa làm chế bản lụa và in lụa, là công cụ vô cùng cần thiết trong in lụa. Hình ảnh của khung lụa gần giống như khung tranh hình chữ nhật và có những đặc điểm sau:
