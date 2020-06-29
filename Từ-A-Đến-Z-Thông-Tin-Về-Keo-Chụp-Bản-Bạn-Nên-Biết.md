@@ -1,4 +1,4 @@
-Keo chụp bản không thể thiếu khi thực hiện kỹ thuật in lụa. Vậy cụ thể keo chụp bản là gì? Cùng BiCi tìm hiểu ngay bạn nhé!
+[Keo chụp bản](https://github.com/BuiMiMi/kienthucdongphuc/wiki/T%E1%BB%AB-A-%C4%90%E1%BA%BFn-Z-Th%C3%B4ng-Tin-V%E1%BB%81-Keo-Ch%E1%BB%A5p-B%E1%BA%A3n-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) không thể thiếu khi thực hiện kỹ thuật in lụa. Vậy cụ thể keo chụp bản là gì? Cùng BiCi tìm hiểu ngay bạn nhé!
 
 ## Keo Chụp Bản Là Gì?
 ✔ Keo chụp bản hay còn được biết đến với cái tên là keo cảm quang - loại hóa chất lỏng sệt sử dụng trong ngành in lụa. Loại keo đặc trưng này được dùng tạo bản in, trước công đoạn chụp bản, in ấn người thợ đều phải quét một lớp keo lên bản in trước mới có thể tiếp tục in được.
@@ -8,6 +8,8 @@ Keo chụp bản không thể thiếu khi thực hiện kỹ thuật in lụa. V
 ✔ Thành phần keo chụp bản được cấu tạo từ nhũ tương và chất bắt sáng:
 
 Nhũ tương: là loại dung môi đặc biệt sẽ hòa tan chất bắt sáng và đóng cứng khi chất bắt sáng xúc tác. Chất bắt sáng hay thuốc bắt sáng hay bột cảm quang (Diazo, Mocromat, Chrome...) là một số hợp chất hóa học có tác dụng xúc tác khi gặp ánh sáng. Chất bắt sáng thường có dạng bột hoặc nước đựng trong bịch/hũ cách sáng.
+
+![](https://www.bici.vn/StoreData/images/PageData/keo-chup-ban-la-gi.jpg)
 
 ## Các Loại Keo Chụp Bản Thông Dụng Nhất
 ✔ Hiện nay trên thị trường có rất nhiều loại keo chụp bản, để tránh mua và sử dụng những sản phảm không chất lượng hay không phù hợp với yêu cầu sản phẩm. Bạn nên có kiến thức về các loại keo chụp bản thông dụng nhất dưới đây:
