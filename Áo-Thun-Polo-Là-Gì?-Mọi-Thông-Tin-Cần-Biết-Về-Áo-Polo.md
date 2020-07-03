@@ -1,4 +1,4 @@
-Phải chăng bạn đang có ý định tìm mua áo thun Polo ? Theo bạn áo polo là gì ? Những cách mix match nào với áo polo là đẹp nhất? Đọc ngay những thông
+Phải chăng bạn đang có ý định tìm mua [áo thun polo](https://github.com/BuiMiMi/kienthucdongphuc/wiki/%C3%81o-Thun-Polo-L%C3%A0-G%C3%AC%3F-M%E1%BB%8Di-Th%C3%B4ng-Tin-C%E1%BA%A7n-Bi%E1%BA%BFt-V%E1%BB%81-%C3%81o-Polo) ? Theo bạn áo polo là gì ? Những cách mix match nào với áo polo là đẹp nhất? Đọc ngay những thông
 
 ## Áo Polo Là Gì
 Áo polo là loại áo có cổ hay cụ thể hơn là kiểu áo cổ gập với một tên gọi khác là áo phông polo. Áo thun polo được may bằng chất liệu vải thun co giãn, sở hữu khả năng thấm hút mồ hôi tốt, đem đến cho người mặc sự thoải mái, dễ chịu và thông thoáng.
