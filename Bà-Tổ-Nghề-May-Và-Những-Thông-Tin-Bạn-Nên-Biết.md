@@ -1,4 +1,4 @@
-Cứ đến ngày 12 tháng 12 âm lịch hàng năm là dân làng Trạch Xá (xã Hoà Lâm, huyện Ứng Hoà, Hà Nội), từ người già đến trẻ nhỏ lại náo nức hòa mình vào ngày Giỗ tổ nghề may, tưởng nhớ công ơn bà tổ nghề may. Cùng đọc ngay những nội dung chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
+Cứ đến ngày 12 tháng 12 âm lịch hàng năm là dân làng Trạch Xá (xã Hoà Lâm, huyện Ứng Hoà, Hà Nội), từ người già đến trẻ nhỏ lại náo nức hòa mình vào ngày Giỗ tổ nghề may, tưởng nhớ công ơn [Bà Tổ nghề may](https://github.com/BuiMiMi/kienthucdongphuc/wiki/B%C3%A0-T%E1%BB%95-Ngh%E1%BB%81-May-V%C3%A0-Nh%E1%BB%AFng-Th%C3%B4ng-Tin-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt). Cùng đọc ngay những nội dung chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## Ngày Giỗ Tổ Nghề May
 Vào ngày 12 tháng 12 hằng năm, những người thợ may hay người kinh doanh trong lĩnh vực may mặc thường thành kính sắm lễ Giỗ tổ nghề may để cung kính tưởng nhớ các vị tiền bối có công lưu truyền thủ nghệ.
