@@ -1,4 +1,4 @@
-Mặc dù không xa lạ gì với đời sống của chúng ta nhưng không phải ai cũng biết rõ về chất liệu vải kaki. Cùng BiCi tìm hiểu chi tiết về loại vải này để có thêm kiến thức hữu ích cho mình bạn nhé!
+Mặc dù không xa lạ gì với đời sống của chúng ta nhưng không phải ai cũng biết rõ về chất liệu [vải kaki](https://github.com/BuiMiMi/kienthucdongphuc/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Kaki). Cùng BiCi tìm hiểu chi tiết về loại vải này để có thêm kiến thức hữu ích cho mình bạn nhé!
 
 ## Vải Kaki Là Gì?
 Vải kaki là chất liệu vải được dệt từ 100% cotton hoặc sợi pha cotton kết hợp sợi tổng hợp. Vải kaki có mình vải khá dài và cứng cáp. Với thành phần cotton trong sợi vải được dệt chắc chắn mang đến cảm giác mát mẻ, thoáng mát và tiện dụng cho người mặc.
